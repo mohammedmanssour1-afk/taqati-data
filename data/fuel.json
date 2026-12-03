@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:43:06+00:00",
+ "updated": "2026-12-03T02:25:38+00:00",
  "rows": [
   {
    "date": "2024-12-03",
@@ -994,23 +994,26 @@
    "g98": 2309000,
    "diesel": 2445000,
    "gas": 1636000,
-   "source": "press: almodon.com (single source, matches nearby tables)"
+   "source": "ministry",
+   "decision": "47/2"
   },
   {
    "date": "2026-11-24",
    "g95": 2242000,
    "g98": 2260000,
    "diesel": 2397000,
-   "gas": 1625000,
-   "source": "press: almodon.com (single source, matches nearby tables)"
+   "gas": 1636000,
+   "source": "ministry",
+   "decision": "250"
   },
   {
    "date": "2026-11-27",
    "g95": 2158000,
    "g98": 2176000,
    "diesel": 2295000,
-   "gas": 1625000,
-   "source": "press: almodon.com (single source, matches nearby tables)"
+   "gas": 1636000,
+   "source": "ministry",
+   "decision": "254"
   },
   {
    "date": "2026-12-01",
@@ -1018,7 +1021,8 @@
    "g98": 2153000,
    "diesel": 2259000,
    "gas": 1596000,
-   "source": "press: almodon.com (single source, matches nearby tables)"
+   "source": "ministry",
+   "decision": "256"
   }
  ]
 }

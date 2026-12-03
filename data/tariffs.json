@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:43:06+00:00",
+ "updated": "2026-12-03T02:25:38+00:00",
  "rows": [
   {
    "month": "2024-09",
@@ -156,6 +156,12 @@
    "urban": 52622,
    "canister": 2662915,
    "source": "seed: Ministry statement, 30 Oct 2026"
+  },
+  {
+   "month": "2026-11",
+   "urban": 50382,
+   "canister": 2536417,
+   "source": "ministry"
   }
  ]
 }
