@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:25:38+00:00",
+ "updated": "2026-12-04T14:55:24+00:00",
  "rows": [
   {
    "date": "2024-12-03",
@@ -1023,6 +1023,14 @@
    "gas": 1596000,
    "source": "ministry",
    "decision": "256"
+  },
+  {
+   "date": "2026-12-04",
+   "g95": 2121000,
+   "g98": 2139000,
+   "diesel": 2218000,
+   "gas": 1596000,
+   "source": "press: almodon.com (single source, matches nearby tables)"
   }
  ]
 }
