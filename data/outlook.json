@@ -2,7 +2,7 @@
  "after_table": "2026-12-11",
  "method": "trend + NY Harbor wholesale prices (EIA via FRED)",
  "g95": {
-  "call": "unclear",
+  "call": "up",
   "right": 57,
   "tested": 62
  },
