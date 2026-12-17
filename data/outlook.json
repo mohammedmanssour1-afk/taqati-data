@@ -3,11 +3,11 @@
  "method": "trend + NY Harbor wholesale prices (EIA via FRED)",
  "g95": {
   "call": "unclear",
-  "right": 58,
-  "tested": 63
+  "right": 57,
+  "tested": 62
  },
  "diesel": {
-  "call": "unclear",
+  "call": "down",
   "right": 57,
   "tested": 62
  }
