@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:01:46+00:00",
+ "updated": "2026-12-25T01:23:11+00:00",
  "rows": [
   {
    "date": "2024-12-03",
@@ -1069,6 +1069,14 @@
    "g95": 2129000,
    "g98": 2147000,
    "diesel": 1985000,
+   "gas": 1664000,
+   "source": "press: almodon.com (single source, matches nearby tables)"
+  },
+  {
+   "date": "2026-12-24",
+   "g95": 2134000,
+   "g98": 2152000,
+   "diesel": 1956000,
    "gas": 1664000,
    "source": "press: almodon.com (single source, matches nearby tables)"
   }
