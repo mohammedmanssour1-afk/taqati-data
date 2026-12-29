@@ -1,10 +1,10 @@
 {
- "after_table": "2026-12-24",
+ "after_table": "2026-12-29",
  "method": "trend + NY Harbor wholesale prices (EIA via FRED)",
  "g95": {
   "call": "unclear",
   "right": 59,
-  "tested": 64
+  "tested": 65
  },
  "diesel": {
   "call": "unclear",
